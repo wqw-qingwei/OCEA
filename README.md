@@ -1,6 +1,6 @@
 # R2Gen-Mamba
 
-This is the implementation of [R2Gen-Mamba: A Selective State Space Model for Radiology Report Generation]
+This is the implementation of [Observation-Guided Cross-Modal Enhancement and Alignment for Radiology Report Generation]
 
 
 
@@ -42,11 +42,11 @@ Run `bash test_iu_xray.sh` to test a model on the IU X-Ray data.
 
 Run `bash test_mimic_cxr.sh` to test a model on the MIMIC-CXR data.
 
-Follow or [CheXbert](https://github.com/stanfordmlgroup/CheXbert) to extract the labels and then run `python compute_ce.py`. Note that there are several steps that might accumulate the errors for the computation, e.g., the labelling error and the label conversion. We refer the readers to those new metrics, e.g., [RadGraph](https://github.com/jbdel/rrg_emnlp) and [RadCliQ](https://github.com/rajpurkarlab/CXR-Report-Metric).
+Follow or [CheXbert](https://github.com/stanfordmlgroup/CheXbert) to extract the labels and then run `python compute_ce.py`. Note that there are several steps that might accumulate the errors for the computation, e.g., the labelling error and the label conversion.
 
 ## Visualization
 
 Run `python help.py` to visualize the attention maps on the MIMIC-CXR data.
 
 ## Acknowledgements
-This project is developed based on [R2Gen](https://github.com/zhjohnchan/R2Gen), and we appreciate their original work and open-source contribution.
+This project is developed based on [R2Gen](https://github.com/zhjohnchan/R2Gen),[R2Gen-Mamba](https://github.com/YonghengSun1997/R2Gen-Mamba), and we appreciate their original work and open-source contribution.
