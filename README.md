@@ -1,4 +1,4 @@
-# R2Gen-Mamba
+# OCEA
 
 This is the implementation of [Observation-Guided Cross-Modal Enhancement and Alignment for Radiology Report Generation]
 
