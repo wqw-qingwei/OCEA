@@ -1,0 +1,15 @@
+python main_plot.py \
+--image_dir /mnt/mimic_cxr/images \
+--ann_path /mnt/wqw/Data/annotationl_MeSH_Tags.json \
+--dataset_name mimic_cxr \
+--max_seq_length 100 \
+--max_MeSH_length 10 \
+--threshold 10 \
+--batch_size 1 \
+--epochs 30 \
+--save_dir /mnt/wqw/Research-2/R2Gen-transformer-tag-alldual/mimic_cxr/08-5e51e4-step3-tag10-annotationl_MeSH_Tags/attvis_results \
+--step_size 1 \
+--gamma 0.8 \
+--seed 456789 \
+--beam_size 1 \
+--load /mnt/wqw/Research-2/R2Gen-transformer-tag-alldual/mimic_cxr/08-5e51e4-step3-tag10-annotationl_MeSH_Tags/model_best.pth
